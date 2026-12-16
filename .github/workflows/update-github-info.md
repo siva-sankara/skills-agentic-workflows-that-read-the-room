@@ -38,9 +38,9 @@ update to that source, keep the summaries short, and avoid duplicating existing
 content. Edit only `site/content/github-info.md`, preserving its structure and
 Mona's editorial angle.
 
-If there is a worthwhile, verified change, create one pull request containing
-only that file, with a concise title and a body explaining the sourced updates
-for Mona's review. Do not merge it. If there are no worthwhile updates, call
+If there is a worthwhile, verified change, create one pull request for Mona to
+review. Include only that file, with a concise title and a body explaining the
+sourced updates. Do not merge it. If there are no worthwhile updates, call
 `noop` with a brief reason. If either source cannot be fetched or the evidence
 is insufficient to make a reliable update, use `report_incomplete` and do not
 propose a change.
