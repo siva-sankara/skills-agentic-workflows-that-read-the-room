@@ -1,5 +1,6 @@
 # GitHub Info
-
+## Latest GitHub Updates
+Source: GitHub Blog or GitHub Changelog
 ## Mona's editorial angle
 
 Mona's website focuses on practical GitHub guidance backed by official references from:
